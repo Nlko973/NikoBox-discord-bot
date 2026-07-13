@@ -5,7 +5,7 @@ import { ArrowDown, ArrowUp, ListMusic, Pause, Play, Plus, RotateCcw, Shuffle, S
 import type { DashboardEvent, GuildSummary, PlayerState, RepeatMode } from "@nikobox/shared";
 import { formatDuration } from "@nikobox/shared";
 
-const avatarUrl = "https://media.discordapp.net/attachments/802889927221706762/1518408083225710854/Gemini_Generated_Image_f3twurf3twurf3tw.png?ex=6a39cf39&is=6a387db9&hm=09efde3ad794595a6e999f32e9cc835a19dc7c31931bceb283104ebc7173c7a9&=&format=webp&quality=lossless&width=438&height=438";
+const avatarUrl = "https://i.imgur.com/rKEbcmR.jpeg";
 const tokenStorageKey = "nikobox.adminToken";
 
 const emptyState = (guildId: string): PlayerState => ({
