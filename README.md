@@ -1,4 +1,7 @@
 # NikoBox
+
+[Русский README](README.ru.md)
+
 > 🌐 Language Notice: Bot interface is in English, while some internal admin/web features may use Russian (RU).
 Production-ready Discord music bot with a Next.js dashboard and Lavalink audio streaming.
 
